@@ -1,0 +1,18 @@
+.upgrade-container {
+  margin-top: 15px;
+  text-align: center;
+  background: #111;
+  padding: 10px;
+  border-radius: 8px;
+}
+
+.upgrade-container button {
+  background: #f39c12;
+  color: #fff;
+  border: none;
+  font-weight: bold;
+  padding: 8px 12px;
+  margin-top: 5px;
+  cursor: pointer;
+  border-radius: 5px;
+}

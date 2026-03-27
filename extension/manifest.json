@@ -1,0 +1,10 @@
+{
+  "manifest_version": 3,
+  "name": "SqueezeIt",
+  "version": "1.0",
+  "description": "Compress PDFs and images instantly",
+  "action": {
+    "default_popup": "popup.html"
+  },
+  "permissions": ["storage"]
+}

@@ -1,0 +1,138 @@
+body {
+  font-family: "Inter", system-ui, sans-serif;
+  background: #0e0e0e; /* page background */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+.app {
+  background: #1e1c1b; /* dark card */
+  padding: 40px;
+  border-radius: 16px;
+  width: 100%;
+  max-width: 500px;
+  text-align: center;
+  color: #f5f5f5; /* default text */
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.3);
+}
+
+/* Title */
+h1 {
+  font-size: 2rem;
+  margin-bottom: 1rem;
+  color: #fff; /* ensures it's visible */
+}
+
+/* Subtitle */
+p.subtitle {
+  color: #d3c4b3; /* goldish accent for subtitle */
+  margin-bottom: 2rem;
+}
+
+/* Drop Zone */
+.drop-zone {
+  background: #fff; /* WHITE so text and upload button stand out */
+  color: #2b2b2b; /* dark text on white */
+  padding: 40px;
+  border-radius: 12px;
+  border: 2px dashed #b5835a;
+  margin-bottom: 20px;
+  transition: all 0.3s ease;
+}
+
+.drop-zone.active {
+  border-color: #b5835a;
+  background: #fef8f2;
+  box-shadow: 0 10px 30px rgba(181, 131, 90, 0.3);
+}
+
+/* Upload Button */
+label.upload-btn {
+  background: #b5835a;
+  color: #fff;
+  font-weight: bold;
+  padding: 12px 24px;
+  border-radius: 999px;
+  cursor: pointer;
+  display: inline-block;
+  margin-top: 10px;
+}
+
+label.upload-btn:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 15px #b5835a88;
+}
+
+/* File List */
+.file-info {
+  margin-top: 20px;
+  text-align: left;
+  color: #f5f5f5; /* files text visible on dark card */
+}
+
+.file-card {
+  background: #2b2b2b;
+  color: #fff;
+  padding: 10px 14px;
+  border-radius: 10px;
+  margin-bottom: 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.remove-btn {
+  background: #f55a5a;
+  color: #fff;
+  border: none;
+  padding: 2px 6px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+/* Compress Button */
+button.compress-btn {
+  background: #b5835a;
+  color: #fff;
+  border-radius: 8px;
+  padding: 14px;
+  font-weight: 600;
+  width: 100%;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+button.compress-btn.compressing {
+  animation: pulse 1.2s infinite;
+}
+
+@keyframes pulse {
+  0% { transform: scale(1); box-shadow: 0 0 10px #b5835a44; }
+  50% { transform: scale(1.03); box-shadow: 0 0 20px #b5835a88; }
+  100% { transform: scale(1); box-shadow: 0 0 10px #b5835a44; }
+}
+
+/* Progress Bar */
+.progress-bar {
+  background: #333;
+  border-radius: 8px;
+  overflow: hidden;
+  height: 10px;
+  margin-top: 20px;
+}
+
+.progress-fill {
+  background: #b5835a;
+  height: 100%;
+  width: 0%;
+  transition: width 0.2s ease;
+}
+
+/* Stats */
+.stats {
+  margin-top: 20px;
+  font-weight: 500;
+  color: #f5f5f5;
+}
